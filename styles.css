@@ -1,6 +1,6 @@
 :root {
   --maroon: #800000;
-  --gold: #c5a059;
+  --gold: #e7b24f;
   --parchment: linear-gradient(145deg, #fdf8e8 0%, #f5e9d4 50%, #e8d9bf 100%);
   --ink: #2c1810;
 }
@@ -129,7 +129,7 @@ h1.en-font-fix { font-size: 2.2rem !important; letter-spacing: 0.5px; }
 /* Museum About Section (Cleaned) */
 .museum-about-container {
     padding: 60px 0;
-    background-color: rgba(255, 255, 255, 0.4);
+    background-color: rgba(216, 211, 211, 0.4);
 }
 .display-flex-row {
     display: flex; align-items: flex-start; gap: 50px; flex-wrap: wrap; 
@@ -174,7 +174,7 @@ h1.en-font-fix { font-size: 2.2rem !important; letter-spacing: 0.5px; }
 }
 /* ಡಾ. ಹೆಗ್ಗಡೆಯವರ ಚಿತ್ರದ ಗಾತ್ರ ಹೆಚ್ಚಿಸಲು */
 .about-image-side {
-    flex: 1.2; /* ಚಿತ್ರದ ಜಾಗವನ್ನು ಹೆಚ್ಚಿಸಲಾಗಿದೆ */
+    flex: 1.5px; /* ಚಿತ್ರದ ಜಾಗವನ್ನು ಹೆಚ್ಚಿಸಲಾಗಿದೆ */
 }
 
 .museum-img {
@@ -267,15 +267,15 @@ blockquote {
 @keyframes fade { from {opacity: .4} to {opacity: 1} }
 /* ಸರ್ಚ್ ಸೆಕ್ಷನ್ ಬ್ಯಾಗ್ರೌಂಡ್ ಬದಲಾವಣೆ */
 .section-alt {
-    background-color: #e2b9b6 !important; /* ಹಳೆಯ ಹಸ್ತಪ್ರತಿಯ ಕ್ರೀಮ್ ಬಣ್ಣ */
-    border-top: 2px solid #af8b13ea; /* ಚಿನ್ನದ ಬಣ್ಣದ ಬಾರ್ಡರ್ */
+    background-color: #cfd8d8f1 !important; /* ಹಳೆಯ ಹಸ್ತಪ್ರತಿಯ ಕ್ರೀಮ್ ಬಣ್ಣ */
+    border-top: 4px solid #af8b13ea; /* ಚಿನ್ನದ ಬಣ್ಣದ ಬಾರ್ಡರ್ */
     border-bottom: 2px solid #D4AF37;
 }
 
 /* ಸರ್ಚ್ ಬಟನ್ ಬಣ್ಣ ಬದಲಾವಣೆ */
 .btn-main-search {
     background-color: #d81313 !important; /* ಗಾಢ ಮರೂನ್ */
-    color: #dfad0c !important; /* ಚಿನ್ನದ ಬಣ್ಣದ ಅಕ್ಷರ */
+    color: #271d0d !important; /* ಚಿನ್ನದ ಬಣ್ಣದ ಅಕ್ಷರ */
     border: 2px solid #a7871f;
     transition: 0.3s;
 }
@@ -284,4 +284,133 @@ blockquote {
     background-color: #333331 !important;
     color: #4a0404 !important;
     transform: scale(1.05);
+}
+.nav-menu {
+    display: flex;
+    gap: 30px; /* Adds the "breathing room" between links */
+    align-items: center;
+}
+
+.nav-link {
+    font-family: 'Noto Sans Kannada', sans-serif;
+    font-size: 1.1rem; /* Increases size slightly */
+    font-weight: 500;
+    text-decoration: none;
+    color: #4A0404; /* Deep professional maroon */
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #D4AF37; /* Subtle gold hover effect */
+}
+:root {
+  --terracotta: #9b4428;  /* Deep clay red */
+  --sandalwood: #e9cda3;  /* Warm wood/incense color */
+  --saffron: #f4a460;     /* Monk robe orange */
+  --ink-black: #2c1810;   /* Charcoal ink */
+  --parchment-bg: #fdf5e6; /* Old paper tint */
+}
+
+body {
+  background-color: var(--parchment-bg);
+  /* Adding a subtle paper texture pattern */
+  background-image: url('https://www.transparenttextures.com/patterns/natural-paper.png'); 
+  color: var(--ink-black);
+}
+/* Update the main header background */
+.site-header {
+    background-color: #5d1a1a !important; /* Deep Royal Terracotta */
+    border-bottom: 5px solid #d4af37;     /* Thick Gold base line */
+    padding: 0;
+}
+
+/* Top contact bar (Keep it very dark for contrast) */
+.site-header > div:first-child {
+    background-color: #3d0e0e !important;
+    color: #e9cda3 !important; /* Sandalwood color text */
+}
+
+/* Professional Golden Title Styling */
+.shining-gold-title {
+    font-family: 'Noto Sans Kannada', serif;
+    font-size: 2.6rem !important;
+    font-weight: 700;
+    /* Create an embossed gold effect */
+    background: linear-gradient(to bottom, #f1c40f 0%, #d4af37 50%, #b8860b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(2px 2px 2px rgba(0,0,0,0.4));
+    margin-bottom: 5px;
+}
+
+/* Professional Tagline */
+.tagline {
+    color: #e9cda3 !important; /* Sandalwood color */
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    font-weight: 400;
+    opacity: 0.9;
+}
+.main-nav {
+    margin-top: 25px;
+    display: flex;
+    gap: 35px;
+    justify-content: center;
+}
+
+.main-nav a {
+    color: #ffffff !important; /* Pure white for maximum readability */
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: #f4a460 !important; /* Saffron hover */
+    transform: translateY(-2px);
+}
+
+/* Style for the English Toggle Button to match */
+#langBtn {
+    background: transparent;
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    padding: 5px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#langBtn:hover {
+    background: #d4af37;
+    color: #5d1a1a;
+}
+// ಬಟನ್ ಒತ್ತಿದಾಗ ವಿಂಡೋ ತೋರಿಸಲು
+function openContactModal() {
+    var modal = document.getElementById("contactModal");
+    if (modal) {
+        modal.style.display = "flex";
+    } else {
+        alert("Error: contactModal not found in HTML!");
+    }
+}
+
+// ವಿಂಡೋ ಮುಚ್ಚಲು
+function closeContactModal() {
+    var modal = document.getElementById("contactModal");
+    if (modal) {
+        modal.style.display = "none";
+    }
+}
+
+// ಎಲ್ಲಾ ವಿಂಡೋಗಳನ್ನು ಹೊರಗೆ ಕ್ಲಿಕ್ ಮಾಡಿದಾಗ ಮುಚ್ಚುವ ಲಾಜಿಕ್
+window.onclick = function(event) {
+    const modals = ["facultyModal", "pubModal", "fullAboutModal", "fullViewModal", "detailModal", "contactModal"];
+    modals.forEach(id => {
+        const m = document.getElementById(id);
+        if (m && event.target == m) {
+            m.style.display = "none";
+        }
+    });
 }
